@@ -1,65 +1,64 @@
-<div align="center">
+# Hi, I'm Polat Türk 👋
 
-  <h1>Polat Türk</h1>
-  <p align="center">
-    <b>Software Developer specializing in Backend Systems & Scalable Architecture</b>
-  </p>
+### Backend Developer | .NET Core · Flutter · AI
 
-  <p align="center">
-    <a href="https://linkedin.com/in/polatturk" target="_blank">
-      <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white" />
-    </a>
-    <a href="mailto:polatturkdev@gmail.com">
-      <img src="https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white" />
-    </a>
-    <a href="https://polatturkk.com.tr/" target="_blank">
-      <img src="https://img.shields.io/badge/Portfolio-252525?style=flat-square&logo=google-chrome&logoColor=white" />
-    </a>
-  </p>
-</div>
+I build backend systems, RESTful APIs, and cross-platform applications.  
+I'm passionate about software architecture, clean code, automation, and exploring how AI can improve modern software development.
 
 ---
 
-### 👨‍💻 About Me
+## 🚀 About Me
 
-
-
-I am a **Software Developer** focused on building backend services with the **.NET ecosystem**. I enjoy working on API design, architectural patterns, and creating maintainable code. Currently, I am expanding my knowledge in cloud technologies and distributed systems.
-
-- 🏗 **Focus:** Developing Web APIs with ASP.NET Core and Entity Framework.
-- ⚙️ **Practicing:** N-Tier Architecture and Clean Architecture principles.
-- 🚀 **Learning:** Working on Docker, Microservices, and Cloud (AWS/Azure).
-- 📱 **Other Interests:** Building cross-platform applications with Flutter.
-- ⚡ **Fun Fact:** "Coffee tastes better when the code works on the first try."
+- 💻 Focused on **Backend Development with C# and .NET**
+- 📱 Building cross-platform applications with **Flutter**
+- 🔌 Developing RESTful APIs and database-driven applications
+- 🤖 Exploring **AI integration, AI agents, and automation**
+- 🐳 Learning Docker, CI/CD, and modern deployment workflows
+- 📚 Continuously learning and building real-world projects
 
 ---
 
-### 💻 Technical Ecosystem
+## 🛠️ Tech Stack
 
-<div align="center">
+**Backend & Programming**
 
-| **Backend** | **Databases** | **Mobile & Web** | **Tools** |
-| :--- | :--- | :--- | :--- |
-| ![C#](https://img.shields.io/badge/-C%23-239120?style=flat-square&logo=c-sharp&logoColor=white) | ![PostgreSQL](https://img.shields.io/badge/-PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white) | ![Flutter](https://img.shields.io/badge/-Flutter-02569B?style=flat-square&logo=flutter&logoColor=white) | ![Docker](https://img.shields.io/badge/-Docker-2496ED?style=flat-square&logo=docker&logoColor=white) |
-| ![.NET](https://img.shields.io/badge/-.NET-512BD4?style=flat-square&logo=dotnet&logoColor=white) | ![MSSQL](https://img.shields.io/badge/-MSSQL-CC2927?style=flat-square&logo=microsoft-sql-server&logoColor=white) | ![Dart](https://img.shields.io/badge/-Dart-0175C2?style=flat-square&logo=dart&logoColor=white) | ![Git](https://img.shields.io/badge/-Git-F05032?style=flat-square&logo=git&logoColor=white) |
-| ![WebAPI](https://img.shields.io/badge/-WebAPI-512BD4?style=flat-square) | ![Redis](https://img.shields.io/badge/-Redis-DC382D?style=flat-square&logo=redis&logoColor=white) | ![JS](https://img.shields.io/badge/-JS-F7DF1E?style=flat-square&logo=javascript&logoColor=black) | ![Postman](https://img.shields.io/badge/-Postman-FF6C37?style=flat-square&logo=postman&logoColor=white) |
+<p>
+  <img src="https://skillicons.dev/icons?i=cs,dotnet,python" />
+</p>
 
-</div>
+**Frontend & Mobile**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=flutter,dart,html,css,js" />
+</p>
+
+**Database & Infrastructure**
+
+<p>
+<img src="https://skillicons.dev/icons?i=postgres,docker,github,git,cloudflare" />
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/microsoftsqlserver/microsoftsqlserver-original.svg" width="48" height="48" /></p>
+
+**AI & Technologies**
+
+<p>
+  <img src="https://img.shields.io/badge/Claude_Code-D97757?style=for-the-badge&logo=claude&logoColor=white" />
+  <img src="https://img.shields.io/badge/AI_Agents-8A2BE2?style=for-the-badge&logo=openai&logoColor=white" />
+  <img src="https://img.shields.io/badge/Generative_AI-412991?style=for-the-badge&logo=openai&logoColor=white" />
+  <img src="https://img.shields.io/badge/Prompt_Engineering-000000?style=for-the-badge&logo=probot&logoColor=white" />
+</p>
 
 ---
 
-### 📊 Engineering Metrics
+## 📫 Connect With Me
 
-<div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=polatturk&theme=tokyonight&hide_border=true&stroke=0077B5&ring=0077B5&fire=0077B5&currStreakNum=0077B5" width="48%" />
-  
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=polatturk&layout=compact&theme=tokyonight&hide_border=true&hide=html,css&title_color=0077B5" width="45%" />
-</div>
+<p>
+  <a href="https://www.linkedin.com/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+</p>
 
 ---
 
-<div align="center">
-<sub>Built with ❤️ by Polat Türk. Let's build something amazing together.</sub>
-  <br />
-  <img src="https://komarev.com/ghpvc/?username=polatturk&label=PROFILE%20VIEWS&color=0077B5&style=flat-square" />
-</div>
+<p align="center">
+  <i>"Building, learning, and improving — one commit at a time."</i>
+</p>
