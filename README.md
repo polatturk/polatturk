@@ -1,4 +1,4 @@
-# Hi, I'm Polat Türk 👋
+# Hi, I'm Polat Turk 👋
 
 ### Backend Developer | .NET Core · SQL · AI
 
