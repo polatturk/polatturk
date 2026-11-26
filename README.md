@@ -1,6 +1,6 @@
 # Hi, I'm Polat Türk 👋
 
-### Backend Developer | .NET Core · AI
+### Backend Developer | .NET Core · SQL · AI
 
 I build backend systems, RESTful APIs, and cross-platform applications.  
 I'm passionate about software architecture, clean code, automation, and exploring how AI can improve modern software development.
