@@ -1,9 +1,15 @@
-# Hi, I'm Polat Turk 👋
+<p align="center">
+  <img src="https://github.com/polatturk/polatturk/raw/refs/heads/main/Api.gif" alt="API Animation" width="100%">
+</p>
+<h1 align="center">Hi, I'm Polat Turk 👋</h1>
 
-### Backend Developer | .NET Core · SQL · AI
+<h3 align="center">Backend Developer | .NET Core · SQL · AI</h3>
 
-I build backend systems, RESTful APIs, and cross-platform applications.  
-I'm passionate about software architecture, clean code, automation, and exploring how AI can improve modern software development.
+<p align="center">
+  I build backend systems, RESTful APIs, and cross-platform applications.
+  <br />
+  I'm passionate about software architecture, clean code, automation, and exploring how AI can improve modern software development.
+</p>
 
 ---
 
@@ -35,8 +41,9 @@ I'm passionate about software architecture, clean code, automation, and explorin
 **Database & Infrastructure**
 
 <p>
-<img src="https://skillicons.dev/icons?i=postgres,docker,github,git,cloudflare" />
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/microsoftsqlserver/microsoftsqlserver-original.svg" width="48" height="48" /></p>
+  <img src="https://skillicons.dev/icons?i=postgres,docker,github,git,cloudflare" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/microsoftsqlserver/microsoftsqlserver-original.svg" width="48" height="48" />
+</p>
 
 **AI & Technologies**
 
@@ -52,8 +59,11 @@ I'm passionate about software architecture, clean code, automation, and explorin
 ## 📫 Connect With Me
 
 <p>
-  <a href="https://www.linkedin.com/">
+  <a href="https://www.linkedin.com/in/polatturk/">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+  <a href="https://github.com/polatturk">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
   </a>
 </p>
 
