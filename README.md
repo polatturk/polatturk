@@ -1,7 +1,7 @@
 <p align="center">
   <img src="https://github.com/polatturk/polatturk/raw/refs/heads/main/Api.gif" alt="API Animation" width="100%">
 </p>
-<h1 align="center">Hi, I'm Polat Turk 👋</h1>
+<h1 align="center">Hi, I'm Polat Turk</h1>
 
 <h3 align="center">Backend Developer | .NET Core · SQL · AI</h3>
 
@@ -13,13 +13,13 @@
 
 ---
 
-## 🚀 About Me
+## 🙎‍♂️ About Me
 
 - 💻 Focused on **Backend Development with C# and .NET**
 - 📱 Building cross-platform applications with **Flutter**
 - 🔌 Developing RESTful APIs and database-driven applications
 - 🤖 Exploring **AI integration, AI agents, and automation**
-- 🐳 Learning Docker, CI/CD, and modern deployment workflows
+- ☁️ Learning Cloud Technologies, Infrastructure, and Scalable Deployment Solutions
 - 📚 Continuously learning and building real-world projects
 
 ---
