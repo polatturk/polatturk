@@ -23,7 +23,7 @@ I'm passionate about software architecture, clean code, automation, and explorin
 **Backend & Programming**
 
 <p>
-  <img src="https://skillicons.dev/icons?i=cs,dotnet,python" />
+  <img src="https://skillicons.dev/icons?i=cs,dotnet,python,nodejs" />
 </p>
 
 **Frontend & Mobile**
