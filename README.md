@@ -1,10 +1,9 @@
 <p align="center">
   <img src="https://github.com/polatturk/polatturk/raw/refs/heads/main/Api.gif" alt="API Animation" width="100%">
 </p>
-<h1 align="center">Hi, I'm Polat Turk 👋<br>
-Backend Developer | .NET Core · SQL · AI</h1>
+<h1 align="center">Hi, I'm Polat Turk 👋</h1>
 
-<h3 align="center"></h3>
+<h3 align="center">Backend Developer | .NET Core · SQL · AI</h3>
 
 <p align="center">
   I build backend systems, RESTful APIs, and cross-platform applications.
